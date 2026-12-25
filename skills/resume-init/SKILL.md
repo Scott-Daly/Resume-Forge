@@ -1,7 +1,7 @@
 ---
 name: resume-init
 description: >-
-  Scaffolds a fresh Resume Writer workspace (candidate database, master resume template,
+  Scaffolds a fresh Resume-Forge workspace (candidate database, master resume template,
   ATS validation and job-triage scripts, format-aware export renderer, and unit tests)
   in any target directory, asks for the user's preferred final resume format (MS Word,
   PDF, Google Docs, Markdown, etc.), and hands off to resume-ingest for onboarding.
@@ -9,7 +9,7 @@ description: >-
 
 # Resume Init: Workspace Scaffolding & Format Setup
 
-Use this skill when a user wants to initialize a new Resume Writer workspace, set up their candidate evidence database, or bootstrap a fresh resume repository from scratch.
+Use this skill when a user wants to initialize a new Resume-Forge workspace, set up their candidate evidence database, or bootstrap a fresh resume repository from scratch.
 
 ---
 

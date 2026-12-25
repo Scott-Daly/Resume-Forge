@@ -1,4 +1,4 @@
-# Resume Writer — Universal Agent Plugin
+# Resume-Forge — Universal Agent Plugin
 
 A drop-in universal plugin for **Google Antigravity**, **Claude Code**, and **OpenAI Codex** providing an **evidence-grounded, zero-hallucination resume tailoring pipeline**. Install this plugin in your preferred agent environment, initialize a bare-bones workspace in any project folder with your preferred export format (**MS Word `.docx`**, **PDF**, **Google Docs**, or **Markdown**), and tailor ATS-compliant 1-page resumes backed by verified career evidence.
 
@@ -55,11 +55,11 @@ Copy or clone this repository into your global Antigravity plugins directory:
 
 - **Windows (PowerShell)**:
   ```powershell
-  Copy-Item -Recurse . "$env:USERPROFILE\.gemini\config\plugins\resume-writer"
+  Copy-Item -Recurse . "$env:USERPROFILE\.gemini\config\plugins\Resume-Forge"
   ```
 - **macOS / Linux**:
   ```bash
-  cp -r . ~/.gemini/config/plugins/resume-writer
+  cp -r . ~/.gemini/config/plugins/Resume-Forge
   ```
 
 Antigravity automatically discovers `plugin.json`, `rules/AGENTS.md`, and all bundled skills (`resume-init`, `resume-ingest`, `resume-tailor`, `reader-persona-tester`).
@@ -67,19 +67,19 @@ Antigravity automatically discovers `plugin.json`, `rules/AGENTS.md`, and all bu
 ### Claude Code
 Load directly from a local checkout:
 ```bash
-claude --plugin-dir /path/to/Proto-Resume-Writer-Plugin
+claude --plugin-dir /path/to/Resume-Forge
 ```
 Or install via the Claude Code plugin marketplace inside a Claude Code session:
 ```text
-/plugin marketplace add <owner>/<repo>
-/plugin install resume-writer@resume-writer-marketplace
+/plugin marketplace add <owner>/Resume-Forge
+/plugin install resume-forge@resume-forge-marketplace
 ```
-Once installed, invoke skills with `/resume-writer:resume-init`, `/resume-writer:resume-ingest`, `/resume-writer:resume-tailor`, and `/resume-writer:reader-persona-tester` (or naturally in chat). Running `resume-init` also scaffolds `CLAUDE.md` (importing `AGENTS.md`) into your workspace so operating principles stay enforced automatically.
+Once installed, invoke skills with `/resume-forge:resume-init`, `/resume-forge:resume-ingest`, `/resume-forge:resume-tailor`, and `/resume-forge:reader-persona-tester` (or naturally in chat). Running `resume-init` also scaffolds `CLAUDE.md` (importing `AGENTS.md`) into your workspace so operating principles stay enforced automatically.
 
 ### OpenAI Codex
 Install via the Codex CLI or interactive `/plugins` menu:
 ```bash
-codex plugin marketplace add /path/to/Proto-Resume-Writer-Plugin
+codex plugin marketplace add /path/to/Resume-Forge
 ```
 *(Or pass the GitHub repository URL to `codex plugin marketplace add`.)* Codex loads `.codex-plugin/plugin.json` and indexes `skills/` automatically, and `resume-init` scaffolds `AGENTS.md` into your workspace root so operating principles apply in every session.
 
@@ -89,7 +89,7 @@ codex plugin marketplace add /path/to/Proto-Resume-Writer-Plugin
 
 1. Open an empty folder (e.g., `my-resumes/`) in Antigravity, Claude Code, or Codex.
 2. Prompt the agent:
-   > *"Initialize a new Resume Writer workspace in this folder"*
+   > *"Initialize a new Resume-Forge workspace in this folder"*
 3. The **`resume-init`** skill asks for your **preferred final resume format** (`docx`, `pdf`, `google-docs`, `markdown`, or custom) and runs `scaffold/init_workspace.py` to create your bare-bones workspace:
    - `resume-config.json` — Stores your chosen `preferred_format` and `page_limit`
    - `AGENTS.md` & `CLAUDE.md` — Workspace-level operating principles auto-loaded by Codex, Claude Code, and Antigravity
@@ -108,7 +108,7 @@ codex plugin marketplace add /path/to/Proto-Resume-Writer-Plugin
 ## Plugin Structure
 
 ```text
-resume-writer/
+Resume-Forge/
 ├── plugin.json                         # Antigravity plugin manifest
 ├── .claude-plugin/
 │   ├── plugin.json                     # Claude Code plugin manifest

@@ -1,6 +1,6 @@
-# Resume Writer Plugin — Operating Principles
+# Resume-Forge Plugin — Operating Principles
 
-Apply these rules whenever operating inside a Resume Writer workspace (a directory containing `candidate/achievements.yml`) or executing any `resume-*` / `reader-persona-tester` skill.
+Apply these rules whenever operating inside a Resume-Forge workspace (a directory containing `candidate/achievements.yml`) or executing any `resume-*` / `reader-persona-tester` skill.
 
 ---
 

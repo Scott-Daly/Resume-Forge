@@ -1,12 +1,12 @@
 {
-  "name": "resume-writer-marketplace",
+  "name": "resume-forge-marketplace",
   "description": "Evidence-grounded, zero-hallucination resume tailoring plugin.",
   "owner": {
-    "name": "Resume Writer Maintainers"
+    "name": "Resume-Forge Maintainers"
   },
   "plugins": [
     {
-      "name": "resume-writer",
+      "name": "resume-forge",
       "source": "./",
       "description": "Evidence-grounded resume tailoring pipeline: scaffolds a structured candidate workspace with your preferred export format (MS Word, PDF, Google Docs, or Markdown), ingests and audits an existing resume, maps job descriptions to verified achievements, validates ATS compliance, and simulates multi-stage hiring panels."
     }

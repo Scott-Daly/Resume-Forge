@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-init_workspace.py - Bare-Bones Resume Writer Workspace Scaffolder
+init_workspace.py - Bare-Bones Resume-Forge Workspace Scaffolder
 Standard library only.
 
 Copies the starter workspace structure (candidate/, master-resume/, tailored-resumes/,
@@ -141,7 +141,7 @@ def scaffold_workspace(
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Scaffold a bare-bones Resume Writer workspace."
+        description="Scaffold a bare-bones Resume-Forge workspace."
     )
     parser.add_argument(
         "--target",
@@ -175,7 +175,7 @@ def main() -> None:
     )
 
     print("================================================================")
-    print(f"Resume Writer Workspace Scaffold -> {target.resolve()}")
+    print(f"Resume-Forge Workspace Scaffold -> {target.resolve()}")
     print(f"Preferred Export Format          : {preferred_format}")
     print("================================================================")
     print(f"Created : {len(created)} file(s)")
