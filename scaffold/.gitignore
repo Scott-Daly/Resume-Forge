@@ -1,0 +1,20 @@
+# Build artifacts and rendered output
+*.docx
+*.pdf
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+
+# Python environment and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Local workspace scratch
+.scratch/
+tmp/

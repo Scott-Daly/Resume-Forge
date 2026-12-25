@@ -1,0 +1,19 @@
+# Candidate Verified Skills Taxonomy
+# List ONLY skills, tools, and platforms you have verified hands-on experience with.
+# scripts/evaluate_job.py reads this file dynamically to score job posting overlap.
+
+core_domains:
+  - Example Domain 1
+  - Example Domain 2
+
+tools_and_platforms:
+  - Example Tool 1
+  - Example Tool 2
+
+analytical_and_technical:
+  - Example Technical Skill 1
+  - Example Technical Skill 2
+
+communication_and_leadership:
+  - Example Leadership Skill 1
+  - Example Leadership Skill 2

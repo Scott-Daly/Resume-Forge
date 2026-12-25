@@ -1,0 +1,19 @@
+# Candidate Granular Achievements Database
+# Schema:
+#   id: string (ACH-xxx)
+#   role: string ("Role Title | Company Name")
+#   accomplishment: string (what you did)
+#   metric: string (verified, measurable outcome)
+#   timeframe: string ("Mon YYYY - Mon YYYY" or "Present")
+#   tools: list of strings
+#   verified: boolean (MUST be true before validate_resume.py accepts this ID)
+
+- id: "ACH-001"
+  role: "Role Title | Example Company"
+  accomplishment: "Replace this example with a concrete, verified accomplishment from your career."
+  metric: "Replace with a verified metric (e.g., reduced processing time by 35% across 4 teams)"
+  timeframe: "Jan 2024 - Present"
+  tools:
+    - "Tool A"
+    - "Tool B"
+  verified: false
